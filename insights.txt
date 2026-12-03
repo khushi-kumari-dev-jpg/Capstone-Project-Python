@@ -1,0 +1,6 @@
+
+PERSONAL EXPENSE TRACKER REPORT
+
+Total Income: Rs. 276690
+Total Expenses: Rs. 50166
+Remaining Balance: Rs. 226524
